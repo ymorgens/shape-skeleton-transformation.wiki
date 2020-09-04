@@ -10,7 +10,10 @@ MATLAB
 
 As an example (See demo_transformBaseShapeRandom.m), the novel object and the subparts of its skeleton representation (right) are transformed (left) to produce a new variant.  The smoothed versions (lower left) may be preferred to remove discontinuities that arise due to the transformation.
 
-![](https://github.com/ymorgens/shape-skeleton-transformation/blob/master/skeleton_transformation/demoexample.png)
+
+<p align="center">
+  <img width="460" src="https://github.com/ymorgens/shape-skeleton-transformation/blob/master/skeleton_transformation/demoexample.png">
+</p>
 
 ## Reference
 ***
